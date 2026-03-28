@@ -4,16 +4,16 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-fonttools = "4.42.0"
+fonttools = "4.60.2"
 matplotlib = "3.7.2"
 torch = "2.1.0"
 xformers = "0.0.22.post7"
 numpy = "1.25.2"
-transformers = "4.35.2"
-lightning = "2.0.6"
+transformers = "4.53.0"
+lightning = "2.3.3"
 wandb = "0.15.8"
 fs = "2.4.16"
-gradio = "3.42.0"
+gradio = "6.7.0"
 uharfbuzz = "0.37.3"
 
 [dev-packages]
